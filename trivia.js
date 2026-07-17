@@ -45,7 +45,7 @@ function endGame(reason) {
 function startTimer() {
   gameTimer = setTimeout(() => {
     endGame("Time is up!");
-  }, TIME_LIMIT * 1000); // setTimeout uses milliseconds
+  }, TIME_LIMIT * 1000); // setTimeout for 1 second
 }
 
 function askQuestion() {
